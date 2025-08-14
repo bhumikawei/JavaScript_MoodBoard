@@ -1,0 +1,77 @@
+body {
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  font-family: 'Orbitron', sans-serif;
+  color: #fff;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  max-width: 600px;
+  margin: auto;
+  text-align: center;
+}
+
+h1 {
+  color: #ff00cc;
+  text-shadow: 0 0 10px #ff00cc;
+}
+
+input {
+  padding: 10px;
+  width: 60%;
+  border: none;
+  border-radius: 5px;
+  background-color: #1f1f1f;
+  color: #0ff;
+  font-size: 1em;
+  box-shadow: 0 0 5px #0ff;
+}
+
+button {
+  padding: 10px 20px;
+  margin-left: 10px;
+  background-color: #ff00cc;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 0 10px #ff00cc;
+}
+
+#moodBoard {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 30px;
+  justify-content: center;
+}
+
+.moodCard {
+  background: linear-gradient(135deg, #ff00cc, #3333ff);
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+  position: relative;
+  font-size: 1.2em;
+  box-shadow: 0 0 15px #0ff;
+  transition: transform 0.3s;
+  min-width: 120px;
+}
+
+.moodCard:hover {
+  transform: scale(1.1);
+}
+
+.removeBtn {
+  position: absolute;
+  top: 5px;
+  right: 8px;
+  background: transparent;
+  border: none;
+  color: white;
+  font-weight: bold;
+  font-size: 1.2em;
+  cursor: pointer;
+}
