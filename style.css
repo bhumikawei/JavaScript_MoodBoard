@@ -1,4 +1,4 @@
-/* Full-screen dark gradient background */
+/* Full-screen dark gradient background
 body {
   margin: 0;
   padding: 0;
@@ -12,7 +12,7 @@ body {
 }
 
 /* Centered container with glowing border */
-.container {
+/* .container {
   background-color: rgba(0, 0, 0, 0.7);
   padding: 30px;
   border-radius: 15px;
@@ -20,18 +20,18 @@ body {
   text-align: center;
   width: 90%;
   max-width: 600px;
-}
+} */
 
 /* Neon title */
-h1 {
+/* h1 {
   color: #ff00cc;
   text-shadow: 0 0 10px #ff00cc, 0 0 20px #ff00cc;
   font-size: 2.5em;
   margin-bottom: 20px;
-}
+} */
 
 /* Input field with neon glow */
-input {
+/* input {
   padding: 12px;
   width: 60%;
   border: none;
@@ -41,10 +41,10 @@ input {
   font-size: 1em;
   box-shadow: 0 0 10px #00ffff;
   outline: none;
-}
+} */
 
 /* Button with cyberpunk glow */
-button {
+/* button {
   padding: 12px 20px;
   margin-left: 10px;
   background-color: #ff00cc;
@@ -60,19 +60,19 @@ button {
 button:hover {
   transform: scale(1.05);
   background-color: #ff33dd;
-}
+} */
 
 /* Mood board layout */
-#moodBoard {
+/* #moodBoard {
   display: flex;
   flex-wrap: wrap;
   gap: 15px;
   margin-top: 30px;
-  justify-content: center;
+  justify-content: center; 
 }
 
 /* Mood card styling */
-.moodCard {
+/* .moodCard {
   background: linear-gradient(135deg, #ff00cc, #3333ff);
   color: white;
   padding: 20px;
@@ -86,9 +86,9 @@ button:hover {
 
 .moodCard:hover {
   transform: scale(1.1);
-}
+} */
 
-/* Remove button on each card */
+/* Remove button on each card
 .removeBtn {
   position: absolute;
   top: 5px;
@@ -99,4 +99,118 @@ button:hover {
   font-weight: bold;
   font-size: 1.2em;
   cursor: pointer;
+}  */
+
+
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #0a0a0a;
+  color: #0ff;
+  font-family: 'Orbitron', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  text-align: center;
+  max-width: 800px;
+  padding: 30px;
+  border-radius: 12px;
+  background: linear-gradient(145deg, #111, #1a1a1a);
+  box-shadow: 0 0 30px #0ff, 0 0 10px #f0f inset;
+}
+
+/* 🔥 Title */
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  color: #f0f;
+  text-shadow: 0 0 10px #f0f, 0 0 20px #0ff;
+}
+
+/* 🧃 Input box */
+#moodInput {
+  padding: 12px;
+  width: 60%;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  background-color: #1f1f1f;
+  color: #0ff;
+  box-shadow: 0 0 8px #0ff;
+  margin-bottom: 20px;
+}
+
+/* 💾 Add Mood Button */
+#addMoodBtn {
+  padding: 12px 20px;
+  margin-left: 10px;
+  border: none;
+  border-radius: 8px;
+  background-color: #f0f;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 0 10px #f0f;
+  transition: background-color 0.2s ease;
+}
+
+#addMoodBtn:hover {
+  background-color: #ff00cc;
+}
+
+/* 🌌 Mood Board */
+#moodBoard {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+/* 🧠 Mood Card */
+.moodCard {
+  position: relative;
+  background-color: #1a1a1a;
+  color: #0ff;
+  padding: 20px;
+  border-radius: 12px;
+  min-width: 200px;
+  max-width: 250px;
+  font-size: 1.2rem;
+  box-shadow: 0 0 15px #0ff, 0 0 5px #f0f inset;
+  transition: transform 0.3s ease;
+  overflow-wrap: break-word;
+}
+
+.moodCard:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px #0ff, 0 0 10px #f0f inset;
+}
+
+/* ❌ Remove Button */
+.removeBtn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: transparent;
+  border: none;
+  color: #ff4d4d;
+  font-size: 1.2rem;
+  cursor: pointer;
+  z-index: 2;
+  padding: 2px;
+}
+
+.removeBtn:hover {
+  text-shadow: 0 0 5px #ff4d4d;
 }
