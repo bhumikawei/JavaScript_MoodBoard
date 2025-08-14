@@ -1,45 +1,68 @@
+/* Full-screen dark gradient background */
 body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
   background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
   font-family: 'Orbitron', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
   color: #fff;
-  margin: 0;
-  padding: 20px;
 }
 
+/* Centered container with glowing border */
 .container {
-  max-width: 600px;
-  margin: auto;
+  background-color: rgba(0, 0, 0, 0.7);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px #ff00cc, 0 0 40px #00ffff;
   text-align: center;
+  width: 90%;
+  max-width: 600px;
 }
 
+/* Neon title */
 h1 {
   color: #ff00cc;
-  text-shadow: 0 0 10px #ff00cc;
+  text-shadow: 0 0 10px #ff00cc, 0 0 20px #ff00cc;
+  font-size: 2.5em;
+  margin-bottom: 20px;
 }
 
+/* Input field with neon glow */
 input {
-  padding: 10px;
+  padding: 12px;
   width: 60%;
   border: none;
-  border-radius: 5px;
+  border-radius: 8px;
   background-color: #1f1f1f;
-  color: #0ff;
+  color: #00ffff;
   font-size: 1em;
-  box-shadow: 0 0 5px #0ff;
+  box-shadow: 0 0 10px #00ffff;
+  outline: none;
 }
 
+/* Button with cyberpunk glow */
 button {
-  padding: 10px 20px;
+  padding: 12px 20px;
   margin-left: 10px;
   background-color: #ff00cc;
   color: white;
   border: none;
-  border-radius: 5px;
+  border-radius: 8px;
   font-weight: bold;
   cursor: pointer;
-  box-shadow: 0 0 10px #ff00cc;
+  box-shadow: 0 0 10px #ff00cc, 0 0 20px #ff00cc;
+  transition: transform 0.2s ease;
 }
 
+button:hover {
+  transform: scale(1.05);
+  background-color: #ff33dd;
+}
+
+/* Mood board layout */
 #moodBoard {
   display: flex;
   flex-wrap: wrap;
@@ -48,6 +71,7 @@ button {
   justify-content: center;
 }
 
+/* Mood card styling */
 .moodCard {
   background: linear-gradient(135deg, #ff00cc, #3333ff);
   color: white;
@@ -55,7 +79,7 @@ button {
   border-radius: 10px;
   position: relative;
   font-size: 1.2em;
-  box-shadow: 0 0 15px #0ff;
+  box-shadow: 0 0 15px #00ffff, 0 0 25px #ff00cc;
   transition: transform 0.3s;
   min-width: 120px;
 }
@@ -64,6 +88,7 @@ button {
   transform: scale(1.1);
 }
 
+/* Remove button on each card */
 .removeBtn {
   position: absolute;
   top: 5px;
