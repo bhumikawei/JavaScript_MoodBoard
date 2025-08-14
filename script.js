@@ -1,7 +1,7 @@
 //Grab the button and input box from html
 const addButton = document.getElementById("addMood");//the pink button you click
-const moodInput = document.getElementById("addMood");//the box where you type your mood
-const moodBoard = document.getElementById("addMood");//the place where the moodboard shows up
+const moodInput = document.getElementById("moodInput");//the box where you type your mood
+const moodBoard = document.getElementById("moodBoard");//the place where the moodboard shows up
 
 //Listen for clicks on the button
 addButton.addEventListener("click", () => {
